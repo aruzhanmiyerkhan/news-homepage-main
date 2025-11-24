@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <title>Frontend Mentor | News homepage</title>
+
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      background-color: hsl(36, 100%, 99%);
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 40px 100px;
+    }
+
+    .menu p {
+      display: inline-block;
+      margin-right: 30px;
+      font-size: 16px;
+      color: hsl(236, 13%, 42%);
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .menu p:hover {
+      color: hsl(5, 85%, 63%);
+    }
+    main {
+      display: flex;
+      justify-content: space-between;
+      padding: 0 100px;
+      margin-top: 20px;
+    }
+
+    .main-left {
+      width: 65%;
+    }
+
+    .main-left img {
+      width: 100%;
+      height: auto;
+      border-radius: 5px;
+    }
+
+    .text {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-top: 25px;
+      gap: 40px;
+    }
+
+    .text h1 {
+      width: 50%;
+      font-size: 48px;
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    .text-content {
+      width: 50%;
+    }
+
+    .text-content p {
+      font-size: 16px;
+      color: hsl(236, 13%, 42%);
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    button {
+      background-color: hsl(5, 85%, 63%);
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: black;
+    }
+    .side {
+      width: 30%;
+      background-color: hsl(240, 100%, 5%);
+      color: white;
+      padding: 25px;
+      border-radius: 5px;
+    }
+
+    .side h2 {
+      color: hsl(35, 77%, 62%);
+      font-size: 30px;
+    }
+
+    .side h4 {
+      margin-bottom: 5px;
+      cursor: pointer;
+    }
+
+    .side h4:hover {
+      color: hsl(35, 77%, 62%);
+    }
+
+    .side p {
+      font-size: 14px;
+      color: hsl(233, 8%, 79%);
+      line-height: 1.6;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid hsl(233, 8%, 79%);
+      margin: 20px 0;
+    }
+    .bottom {
+      display: flex;
+      justify-content: space-between;
+      padding: 60px 100px;
+      gap: 40px;
+    }
+
+    .card {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      max-width: 300px;
+    }
+
+    .card img {
+      width: 100px;
+      height: 130px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      color: hsl(233, 8%, 79%);
+      font-size: 30px;
+      margin: 0;
+    }
+
+    .card h4 {
+      margin: 5px 0;
+      cursor: pointer;
+    }
+
+    .card h4:hover {
+      color: hsl(5, 85%, 63%);
+    }
+
+    .card p {
+      font-size: 14px;
+      color: hsl(236, 13%, 42%);
+      line-height: 1.6;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="assets/images/logo.svg" alt="Logo">
+    <div class="menu">
+      <p>Home</p>
+      <p>New</p>
+      <p>Popular</p>
+      <p>Trending</p>
+      <p>Categories</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="main-left">
+      <img src="assets/images/image-web-3-desktop.jpg" alt="web-3-desktop">
+      <div class="text">
+        <h1>The Bright Future of Web 3.0?</h1>
+        <div class="text-content">
+          <p>We dive into the next evolution of the web that claims to put the power of the platforms back into the hands of the people. 
+            But is it really fulfilling its promise?</p>
+          <button>Read more</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="side">
+      <h2>New</h2>
+
+      <h4>Hydrogen VS Electric Cars</h4>
+      <p>Will hydrogen-fueled cars ever catch up to EVs?</p>
+      <hr>
+
+      <h4>The Downsides of AI Artistry</h4>
+      <p>What are the possible adverse effects of on-demand AI image generation?</p>
+      <hr>
+
+      <h4>Is VC Funding Drying Up?</h4>
+      <p>Private funding by VC firms is down 50% YOY. We take a look at what that means.</p>
+    </div>
+  </main>
+
+  <section class="bottom">
+    <div class="card">
+      <img src="assets/images/image-retro-pcs.jpg" alt="">
+      <div>
+        <h3>01</h3>
+        <h4>Reviving Retro PCs</h4>
+        <p>What happens when old PCs are given modern upgrades?</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/image-top-laptops.jpg" alt="">
+      <div>
+        <h3>02</h3>
+        <h4>Top 10 Laptops of 2022</h4>
+        <p>Our best picks for various needs and budgets.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/image-gaming-growth.jpg" alt="">
+      <div>
+        <h3>03</h3>
+        <h4>The Growth of Gaming</h4>
+        <p>How the pandemic has sparked fresh opportunities.</p>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
